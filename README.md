@@ -2,6 +2,8 @@
 
 **Dados aplicados à logística** · Guarulhos/SP
 
+> 🚀 **Aberto a novas oportunidades de carreira** em Análise de Dados, Logística e Desenvolvimento de Sistemas.
+
 Trabalho com operação logística de e-commerce e hoje atuo com dados: transformo o que acontece no armazém (recebimento, armazenagem, SLA, produtividade hora a hora) em indicadores, relatórios e automações que ajudam o time a decidir mais rápido.
 
 Estudo **Análise e Desenvolvimento de Sistemas** na UNINOVE e uso programação para tirar trabalho manual do caminho.
@@ -43,5 +45,8 @@ Estudo **Análise e Desenvolvimento de Sistemas** na UNINOVE e uso programação
 - 🏅 Formação Decola White Belt
 
 ### Contato
+
+Aberto a conversar sobre novas oportunidades. Fale comigo pelo LinkedIn:
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolas-fernandes-novais-180129345/)
