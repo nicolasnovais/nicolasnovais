@@ -1,7 +1,7 @@
 <a href="https://www.linkedin.com/in/nicolas-fernandes-novais-180129345/"><img src="assets/faixa.svg" alt="Nicolas Novais. Dados aplicados à logística, em Guarulhos/SP. Aberto a novas oportunidades." width="100%"></a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nicolas-fernandes-novais-180129345/"><img src="https://img.shields.io/badge/LinkedIn-Fale%20comigo-c8ff4d?style=for-the-badge&logo=linkedin&logoColor=0c0d10&labelColor=0c0d10" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/nicolas-fernandes-novais-180129345/"><img src="https://img.shields.io/badge/LinkedIn-Fale%20comigo-a78bfa?style=for-the-badge&logo=linkedin&logoColor=0c0d10&labelColor=0c0d10" alt="LinkedIn"></a>
   <a href="https://varzeapro.vercel.app"><img src="https://img.shields.io/badge/VarzeaPro-Jogar%20agora-c8ff4d?style=for-the-badge&logo=vercel&logoColor=0c0d10&labelColor=0c0d10" alt="Abrir o VarzeaPro"></a>
 </p>
 
@@ -13,17 +13,17 @@ Trabalho com operação logística de e-commerce e hoje atuo com dados: transfor
 
 ### Inventário
 
-![SQL](https://img.shields.io/badge/SQL-0c0d10?style=for-the-badge&logo=postgresql&logoColor=c8ff4d)
-![Python](https://img.shields.io/badge/Python-0c0d10?style=for-the-badge&logo=python&logoColor=c8ff4d)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-0c0d10?style=for-the-badge&logo=looker&logoColor=c8ff4d)
-![Power BI](https://img.shields.io/badge/Power%20BI-0c0d10?style=for-the-badge&logo=powerbi&logoColor=c8ff4d)
-![Excel](https://img.shields.io/badge/Excel-0c0d10?style=for-the-badge&logo=microsoftexcel&logoColor=c8ff4d)
-![Apps Script](https://img.shields.io/badge/Apps%20Script-0c0d10?style=for-the-badge&logo=google&logoColor=c8ff4d)
-![JavaScript](https://img.shields.io/badge/JavaScript-0c0d10?style=for-the-badge&logo=javascript&logoColor=c8ff4d)
-![TypeScript](https://img.shields.io/badge/TypeScript-0c0d10?style=for-the-badge&logo=typescript&logoColor=c8ff4d)
-![React](https://img.shields.io/badge/React-0c0d10?style=for-the-badge&logo=react&logoColor=c8ff4d)
-![Supabase](https://img.shields.io/badge/Supabase-0c0d10?style=for-the-badge&logo=supabase&logoColor=c8ff4d)
-![Git](https://img.shields.io/badge/Git-0c0d10?style=for-the-badge&logo=git&logoColor=c8ff4d)
+![SQL](https://img.shields.io/badge/SQL-0c0d10?style=for-the-badge&logo=postgresql&logoColor=4dd9ff)
+![Python](https://img.shields.io/badge/Python-0c0d10?style=for-the-badge&logo=python&logoColor=ffb547)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-0c0d10?style=for-the-badge&logo=looker&logoColor=5b8cff)
+![Power BI](https://img.shields.io/badge/Power%20BI-0c0d10?style=for-the-badge&logo=powerbi&logoColor=ffd84d)
+![Excel](https://img.shields.io/badge/Excel-0c0d10?style=for-the-badge&logo=microsoftexcel&logoColor=3ddc84)
+![Apps Script](https://img.shields.io/badge/Apps%20Script-0c0d10?style=for-the-badge&logo=google&logoColor=a78bfa)
+![JavaScript](https://img.shields.io/badge/JavaScript-0c0d10?style=for-the-badge&logo=javascript&logoColor=f7df1e)
+![TypeScript](https://img.shields.io/badge/TypeScript-0c0d10?style=for-the-badge&logo=typescript&logoColor=4dd9ff)
+![React](https://img.shields.io/badge/React-0c0d10?style=for-the-badge&logo=react&logoColor=61dafb)
+![Supabase](https://img.shields.io/badge/Supabase-0c0d10?style=for-the-badge&logo=supabase&logoColor=3ecf8e)
+![Git](https://img.shields.io/badge/Git-0c0d10?style=for-the-badge&logo=git&logoColor=ff6b6b)
 
 <img src="assets/conquistas.svg" alt="Conquistas: 4 apps no ar, mais de 300 commits, testes automatizados, privacidade primeiro, Yellow Belt em Lean Six Sigma pela FM2S e White Belt pela Formação Decola." width="100%">
 
