@@ -1,52 +1,52 @@
-# Olá, eu sou o Nicolas 👋
+<a href="https://www.linkedin.com/in/nicolas-fernandes-novais-180129345/"><img src="assets/faixa.svg" alt="Nicolas Novais. Dados aplicados à logística, em Guarulhos/SP. Aberto a novas oportunidades." width="100%"></a>
 
-**Dados aplicados à logística** · Guarulhos/SP
+<p align="center">
+  <a href="https://www.linkedin.com/in/nicolas-fernandes-novais-180129345/"><img src="https://img.shields.io/badge/LinkedIn-Fale%20comigo-c8ff4d?style=for-the-badge&logo=linkedin&logoColor=0c0d10&labelColor=0c0d10" alt="LinkedIn"></a>
+  <a href="https://varzeapro.vercel.app"><img src="https://img.shields.io/badge/VarzeaPro-Jogar%20agora-c8ff4d?style=for-the-badge&logo=vercel&logoColor=0c0d10&labelColor=0c0d10" alt="Abrir o VarzeaPro"></a>
+</p>
 
-> 🚀 **Aberto a novas oportunidades de carreira** em Análise de Dados, Logística e Desenvolvimento de Sistemas.
+Trabalho com operação logística de e-commerce e hoje atuo com dados: transformo o que acontece no armazém (recebimento, armazenagem, SLA, produtividade hora a hora) em indicadores, relatórios e automações que ajudam o time a decidir mais rápido. Estudo Análise e Desenvolvimento de Sistemas na UNINOVE e uso programação para tirar trabalho manual do caminho.
 
-Trabalho com operação logística de e-commerce e hoje atuo com dados: transformo o que acontece no armazém (recebimento, armazenagem, SLA, produtividade hora a hora) em indicadores, relatórios e automações que ajudam o time a decidir mais rápido.
+<img src="assets/ficha.svg" alt="Ficha do jogador: nível 7, 329 commits, 6 projetos públicos e 4 apps no ar." width="100%">
 
-Estudo **Análise e Desenvolvimento de Sistemas** na UNINOVE e uso programação para tirar trabalho manual do caminho.
+## Habilidades
 
-### O que eu faço
+| Poder | Nível de uso |
+| --- | --- |
+| 📊 **Indicadores operacionais**: plano × real, backlog, SLA, produtividade (UPH) e dimensionamento de equipe | ⬛⬛⬛⬛⬛ Diário |
+| 🔎 **Consultas e tratamento de dados** com SQL, Python e planilhas | ⬛⬛⬛⬛⬛ Diário |
+| 📈 **Dashboards** em Looker Studio e Power BI | ⬛⬛⬛⬛⬜ Frequente |
+| ⚙️ **Automação** de rotinas com Google Apps Script e Python | ⬛⬛⬛⬛⬜ Frequente |
+| 💻 **Sistemas web** completos, do banco de dados à interface | ⬛⬛⬛⬜⬜ Em projetos |
 
-- 📊 **Indicadores operacionais:** plano × real, backlog, SLA, produtividade (UPH) e dimensionamento de equipe
-- 🔎 **Consultas e tratamento de dados** com SQL, Python e planilhas
-- 📈 **Dashboards** em Looker Studio e Power BI
-- ⚙️ **Automação** de rotinas com Google Apps Script e Python
-- 💻 **Sistemas web** completos, do banco de dados à interface
+### Inventário
 
-### Ferramentas
+![SQL](https://img.shields.io/badge/SQL-0c0d10?style=for-the-badge&logo=postgresql&logoColor=c8ff4d)
+![Python](https://img.shields.io/badge/Python-0c0d10?style=for-the-badge&logo=python&logoColor=c8ff4d)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-0c0d10?style=for-the-badge&logo=looker&logoColor=c8ff4d)
+![Power BI](https://img.shields.io/badge/Power%20BI-0c0d10?style=for-the-badge&logo=powerbi&logoColor=c8ff4d)
+![Excel](https://img.shields.io/badge/Excel-0c0d10?style=for-the-badge&logo=microsoftexcel&logoColor=c8ff4d)
+![Apps Script](https://img.shields.io/badge/Apps%20Script-0c0d10?style=for-the-badge&logo=google&logoColor=c8ff4d)
+![JavaScript](https://img.shields.io/badge/JavaScript-0c0d10?style=for-the-badge&logo=javascript&logoColor=c8ff4d)
+![TypeScript](https://img.shields.io/badge/TypeScript-0c0d10?style=for-the-badge&logo=typescript&logoColor=c8ff4d)
+![React](https://img.shields.io/badge/React-0c0d10?style=for-the-badge&logo=react&logoColor=c8ff4d)
+![Supabase](https://img.shields.io/badge/Supabase-0c0d10?style=for-the-badge&logo=supabase&logoColor=c8ff4d)
+![Git](https://img.shields.io/badge/Git-0c0d10?style=for-the-badge&logo=git&logoColor=c8ff4d)
 
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<img src="assets/conquistas.svg" alt="Conquistas: 4 apps no ar, mais de 300 commits, testes automatizados, privacidade primeiro, Yellow Belt em Lean Six Sigma pela FM2S e White Belt pela Formação Decola." width="100%">
 
-### Projetos em destaque
+## Coleção de projetos
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [**VarzeaPro**](https://github.com/nicolasnovais/varzeapro) · [ver online](https://varzeapro.vercel.app) | Plataforma gamificada para o futebol de várzea: times, quadras, reservas com regras de negócio e carta de jogador. Banco com segurança por linha (RLS), testes de banco e avisos por e-mail automatizados. | JavaScript, PostgreSQL (Supabase), Apps Script, PWA |
-| [**Nosso Caixa**](https://github.com/nicolasnovais/nosso-caixa) · [ver online](https://nicolasnovais.github.io/nosso-caixa/) | Controle financeiro do casal e do MEI que roda no navegador, com os dados só no aparelho. | HTML, JavaScript, PWA |
-| [**DEVHUB OS**](https://github.com/nicolasnovais/devhub) | Estação de comando local para gerenciar projetos: desktop 3D, janelas, espaços de trabalho, terminal integrado e paleta de comandos. Testes unitários e de interface. | TypeScript, React, Vite, Fastify, Three.js |
+<p>
+  <a href="https://github.com/nicolasnovais/varzeapro"><img src="assets/p-varzeapro.svg" alt="VarzeaPro: futebol de várzea gamificado, com times, quadras, reservas e carta de jogador." width="49%"></a>
+  <a href="https://github.com/nicolasnovais/copiloto-ganhos"><img src="assets/p-copiloto.svg" alt="Copiloto de ganhos: metas, regiões e custos para quem dirige com Uber e 99." width="49%"></a>
+  <a href="https://github.com/nicolasnovais/devhub"><img src="assets/p-devhub.svg" alt="DEVHUB OS: estação de comando local com desktop 3D e terminal integrado." width="49%"></a>
+  <a href="https://github.com/nicolasnovais/nosso-caixa"><img src="assets/p-nosso-caixa.svg" alt="Nosso Caixa: controle financeiro do casal e do MEI, com dados só no aparelho." width="49%"></a>
+  <a href="https://github.com/nicolasnovais/palco-hub"><img src="assets/p-palco-hub.svg" alt="Palco Hub: painel para quem vende em live." width="49%"></a>
+</p>
 
-### Formação
+Para ver funcionando: [VarzeaPro](https://varzeapro.vercel.app) · [Copiloto de ganhos](https://nicolasnovais.github.io/copiloto-ganhos/?demo) · [Nosso Caixa](https://nicolasnovais.github.io/nosso-caixa/) · [Palco Hub](https://nicolasnovais.github.io/palco-hub/)
 
-- 🎓 Análise e Desenvolvimento de Sistemas · UNINOVE (em andamento, conclusão 2027)
-- 🏅 Lean Six Sigma Yellow Belt · FM2S
-- 🏅 Formação Decola White Belt
+<img src="assets/missoes.svg" alt="Missões: Análise e Desenvolvimento de Sistemas na UNINOVE, em andamento com conclusão em 2027; nova oportunidade em dados ou logística, aberta; Copiloto de ganhos v1, concluída." width="100%">
 
-### Contato
-
-Aberto a conversar sobre novas oportunidades. Fale comigo pelo LinkedIn:
-
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolas-fernandes-novais-180129345/)
+<p align="center"><sub>XP e nível contam 1 ponto por commit e sobem de nível a cada 50. Números de dezembro de 2026.</sub></p>
