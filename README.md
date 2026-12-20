@@ -9,15 +9,7 @@ Trabalho com operação logística de e-commerce e hoje atuo com dados: transfor
 
 <img src="assets/ficha.svg" alt="Ficha do jogador: nível 7, 329 commits, 6 projetos públicos e 4 apps no ar." width="100%">
 
-## Habilidades
-
-| Poder | Nível de uso |
-| --- | --- |
-| 📊 **Indicadores operacionais**: plano × real, backlog, SLA, produtividade (UPH) e dimensionamento de equipe | ⬛⬛⬛⬛⬛ Diário |
-| 🔎 **Consultas e tratamento de dados** com SQL, Python e planilhas | ⬛⬛⬛⬛⬛ Diário |
-| 📈 **Dashboards** em Looker Studio e Power BI | ⬛⬛⬛⬛⬜ Frequente |
-| ⚙️ **Automação** de rotinas com Google Apps Script e Python | ⬛⬛⬛⬛⬜ Frequente |
-| 💻 **Sistemas web** completos, do banco de dados à interface | ⬛⬛⬛⬜⬜ Em projetos |
+<img src="assets/habilidades.svg" alt="Habilidades: indicadores operacionais e consultas de dados no dia a dia; dashboards e automação com frequência; sistemas web completos em projetos." width="100%">
 
 ### Inventário
 
